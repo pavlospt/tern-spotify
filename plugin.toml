@@ -1,0 +1,10 @@
+schema = 1
+id = "spotify"
+name = "Spotify"
+version = "0.3.0"
+description = "What Spotify is playing, with playback controls and volume, in the widget bar."
+icon = "spotify"
+window = "window.luau"
+
+[icons]
+spotify = "icons/spotify.svg"
